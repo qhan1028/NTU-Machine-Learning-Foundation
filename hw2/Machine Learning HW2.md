@@ -1,5 +1,5 @@
-﻿# Machine Learning HW2
-## b03902089 林良翰
+# Machine Learning HW2
+
 #### 1.
 * $\text{The error of }h\text{ is making an error but predicting }f\text{ correctly + making no error but predicting }f\text{ wrongly.}$
 * The result is $\mu\lambda+(1-\mu)(1-\lambda)$

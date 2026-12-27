@@ -1,5 +1,4 @@
 # Machine Learning HW2
-## b03902089 資工三 林良翰
 
 * Environment: MAC OS X Yosemite 10.10.5
 * Run the program: 
